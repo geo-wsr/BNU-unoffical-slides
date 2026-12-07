@@ -8,8 +8,11 @@
 [![Typst](https://img.shields.io/badge/Typst-0.15.0-239DAD)](https://typst.app/)
 [![License](https://img.shields.io/badge/license-MIT-0B7285)](LICENSE)
 [![Build](https://github.com/geo-wsr/BNU-unoffical-slides/actions/workflows/build.yml/badge.svg)](https://github.com/geo-wsr/BNU-unoffical-slides/actions/workflows/build.yml)
+[![PDF](https://img.shields.io/badge/PDF-View%20sample-BD2C2C)](docs/demo.pdf)
 
 ![模板预览](docs/preview.png)
+
+[查看编译后的完整样例 PDF](docs/demo.pdf)
 
 > **非官方项目。** 本项目由个人维护，不代表或隶属于北京师范大学。
 > 校名、校徽及学部标识的权利归其各自权利人所有。

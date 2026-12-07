@@ -33,7 +33,7 @@
   config-info(
     title: [北京师范大学学术演示模板],
     short-title: [BNU 报告模板],
-    subtitle: [非官方模板 · 四种配色 · 两种徽标模式],
+    subtitle: [可以选择是否包含院徽],
     author: [作者姓名],
     institution: [北京师范大学 \ 地理科学学部],
     date: datetime.today(),
@@ -46,21 +46,33 @@
 
 // =============================================================================
 = 模板概览
+== Typst 简介
+#align(center)[_Typst is a new markup-based typesetting system for the sciences._]
+- Typst 是一个类似 LaTeX 的写作工具，使用 Rust 开发。
+- Typst 的语法比 LaTeX 更轻便简洁，易于上手。
+- 文档办公应用，可在线使用，下载编译器亦可本地使用
+- 增量式编译器，修改文档即刻预览，响应时间为毫秒级至秒级
+- Typst能用在哪里？
+ - 图书、发票、小告示，追求高效自动与成本低廉的商业出版
+ - 讲义、论文、试卷等，数学公式或交叉引用繁多的教育需求
+ - 笔记、简历、幻灯片，能套用模板并个人定制的可打印文档
+ - 读取数据、简单计算、绘图制表能融入文档排版
+
 
 == 设计说明
-- 版式骨架来自 *academic-conf-pre*；格式参照 *scholia*（字体、盒子、编号、三线表）
+- 版式骨架来自 *academic-conf-pre*；盒子样式参照 *scholia*
 - 标题西文 Times New Roman、中文*黑体*；盒子按 scholia knot-style，左侧色条加宽到 3.8pt
-- 双徽统一落款右下角、中间加竖线；章节编号改为「第 N 部分」，目录页居中
+
 - 提供 *blue / wine / green / dark* 四种配色，以及校徽 + 院徽、仅校徽两种模式
 
 #pause
 - #alert[所有素材均可直接叠在深色页眉或浅色正文上]，无需去背
 
 == 字体与字号
-正文 24pt（scholia 11pt 的放大版），一级标题 34pt、二级 28pt、三级 26pt；*所有标题使用黑体（SimHei）*。
+正文 24pt ，一级标题 34pt、二级 28pt、三级 26pt；*所有标题使用黑体（SimHei）*。
 
-图注 / 表注为 0.86em 楷体，盒子的「定理 2.1」标注为 22.8pt 黑体加粗、主题色；盒子标题为斜体墨色，内容为 TNR+楷体。
-*加粗*按 scholia 用 Libertinus Serif + 黑体、_强调_用 TNR + 楷体斜体；两者颜色统一为主题蓝 `#005093`。
+图注 / 表注为 0.86em 楷体，盒子的「定理 2.1」标注为 22.8pt 黑体加粗、主题色；盒子标题为斜体墨色，内容为 Times New Roman+楷体。
+*加粗*按 scholia 用 Libertinus Serif + 黑体、_强调_用 Times New Roman + 楷体斜体；两者颜色统一为主题色。
 
 #underline[下划线]沿用 scholia 的 `evade: false` 与 0.04em 描边；
 填空可写 #fillin(width: 3cm)；行内代码 `typst compile` 用等宽字体。
@@ -92,7 +104,7 @@
   盒子编号与图表、公式一样按「部分.序」自动排列，并可用 `@label` 引用。
 ]
 
-== 原模板 tblock（北师大配色）
+== 原模板 tblock（配色）
 #tblock(title: [三段式盒子])[
   - 深色标题条 + 4pt 渐变细线 + 浅色内容框
   - 与 scholia 风格盒子并存，按需选用
@@ -109,7 +121,7 @@
 
 #figure(
   image("assets/bnu-emblem.svg", width: 12%),
-  caption: [北京师范大学校徽（SVG 矢量，任意缩放不失真）],
+  caption: [北京师范大学校徽],
 ) <fig:emblem>
 
 == 三线表（scholia 样式）
