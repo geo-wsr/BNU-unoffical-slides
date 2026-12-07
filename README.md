@@ -22,6 +22,16 @@
 需要 [Typst 0.15.0](https://github.com/typst/typst/releases/tag/v0.15.0)
 或兼容版本。
 
+从 Typst Universe 初始化：
+
+```bash
+typst init @preview/bnu-unoffical-slides:0.1.0
+cd bnu-unoffical-slides
+typst compile main.typ
+```
+
+从 GitHub 克隆开发仓库：
+
 ```bash
 git clone https://github.com/geo-wsr/BNU-unoffical-slides.git
 cd BNU-unoffical-slides
@@ -49,14 +59,17 @@ typst compile --input theme=dark  main.typ dark.pdf
 typst compile --input faculty=false main.typ bnu-only.pdf
 ```
 
-完整示例见 [`main.typ`](main.typ)，可下载
+开发仓库中的完整示例见
+[`main.typ`](https://github.com/geo-wsr/BNU-unoffical-slides/blob/main/main.typ)，
+Universe 模板入口见
+[`template/main.typ`](template/main.typ)。可下载
 [`docs/demo.pdf`](docs/demo.pdf) 直接预览。
 
 ## 最小用法
 
 ```typ
 #import "@preview/touying:0.6.1": *
-#import "bnu-theme.typ": *
+#import "@preview/bnu-unoffical-slides:0.1.0": *
 
 #show: bnu-theme.with(
   theme: "blue",
@@ -165,6 +178,7 @@ typst compile --input fonts=noto main.typ main.pdf
 ```text
 .
 ├── main.typ             # 可编译的完整示例
+├── template/main.typ    # Typst Universe 初始化入口
 ├── bnu-theme.typ        # 主题、组件和页面实现
 ├── assets/              # 透明底校徽、院徽、横标和水印
 ├── docs/                # README 预览图与示例 PDF
@@ -178,10 +192,14 @@ typst compile --input fonts=noto main.typ main.pdf
 所在机构的视觉识别规范和使用授权。若用于其他学校或机构，请替换这些文件并
 同步修改 `bnu-theme.typ` 中的素材路径。
 
+这些标识不适用项目代码的 MIT 许可。其名称、图形及相关权利归北京师范大学和
+地理科学学部各自权利人所有；本项目不代表学校或学部。
+
 ## 贡献
 
 问题反馈和 Pull Request 均欢迎。提交前请阅读
-[`CONTRIBUTING.md`](CONTRIBUTING.md)，并至少运行：
+[`CONTRIBUTING.md`](https://github.com/geo-wsr/BNU-unoffical-slides/blob/main/CONTRIBUTING.md)，
+并至少运行：
 
 ```bash
 typst compile main.typ main.pdf
@@ -208,7 +226,7 @@ code highlighting.
 
 ```typ
 #import "@preview/touying:0.6.1": *
-#import "bnu-theme.typ": *
+#import "@preview/bnu-unoffical-slides:0.1.0": *
 
 #show: bnu-theme.with(theme: "blue", faculty-logo: true)
 ```

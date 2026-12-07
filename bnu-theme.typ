@@ -57,6 +57,14 @@
 #let bnu-img-faculty-seal    = bnu-assets + "/faculty-seal-color.png"
 #let bnu-img-faculty-seal-white = bnu-assets + "/faculty-seal-white.png"
 
+// 供模板示例复用的图片函数：路径在主题模块内解析，无需在用户项目中复制素材。
+#let bnu-emblem-image(width: auto, height: auto) = {
+  image(bnu-img-emblem, width: width, height: height)
+}
+#let bnu-faculty-seal-image(width: auto, height: auto) = {
+  image(bnu-img-faculty-seal, width: width, height: height)
+}
+
 // 封面 / 目录页蓝带高度：取目录页原来的 2.2em 尺寸，两页严格共用同一常量
 #let bnu-band-height = 2.2em
 

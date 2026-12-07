@@ -12,6 +12,7 @@ compiler = "0.15.0"
 exclude = [
   "/.github/",
   "/docs/",
+  "/main.typ",
   "/.gitattributes",
   "/.gitignore",
   "/.editorconfig",
@@ -20,6 +21,6 @@ exclude = [
 ]
 
 [template]
-path = "."
+path = "template"
 entrypoint = "main.typ"
 thumbnail = "docs/thumbnail.png"

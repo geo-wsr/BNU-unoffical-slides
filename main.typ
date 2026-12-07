@@ -115,12 +115,12 @@
 
 == 自动编号的图
 #figure(
-  image("assets/faculty-seal-color.png", width: 18%),
+  bnu-faculty-seal-image(width: 18%),
   caption: [地理科学学部徽章（透明底素材示例）],
 ) <fig:seal>
 
 #figure(
-  image("assets/bnu-emblem.svg", width: 12%),
+  bnu-emblem-image(width: 12%),
   caption: [北京师范大学校徽],
 ) <fig:emblem>
 
