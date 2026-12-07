@@ -1,0 +1,52 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Typst
+        uses: typst-community/setup-typst@v4
+        with:
+          typst-version: 0.15.0
+
+      - name: Install CJK fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes fonts-noto-cjk fonts-liberation
+
+      - name: Compile default theme
+        run: |
+          mkdir -p build
+          typst compile \
+            --input fonts=noto \
+            main.typ build/main.pdf \
+            --diagnostic-format short
+
+      - name: Compile dark university-only theme
+        run: |
+          typst compile \
+            --input theme=dark \
+            --input faculty=false \
+            --input fonts=noto \
+            main.typ build/dark-university-only.pdf \
+            --diagnostic-format short
+
+      - name: Upload slides
+        uses: actions/upload-artifact@v4
+        with:
+          name: slides
+          path: build/*.pdf
+          if-no-files-found: error

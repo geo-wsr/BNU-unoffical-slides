@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Typst documentation
+    url: https://typst.app/docs/
+    about: 查阅 Typst 语言和标准库文档
+  - name: Touying documentation
+    url: https://touying-typ.github.io/
+    about: 查阅 Touying 演示框架文档

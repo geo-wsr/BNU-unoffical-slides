@@ -1,0 +1,21 @@
+# Generated slide exports
+*.pdf
+!/docs/demo.pdf
+
+# Local build and preview directories
+/.preview-temp/
+/build/
+/tmp/
+
+# Local working files and raw source assets
+/.workbuddy/
+/北京师范大学-*
+/地理科学学部logo(1)/
+/地理科学学部logo(1).zip
+/新建 Typst 文档.typ
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

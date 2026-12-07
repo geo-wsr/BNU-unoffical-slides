@@ -1,0 +1,48 @@
+name: Bug report
+description: 报告编译错误、布局问题或渲染异常
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请提供可复现信息。涉及版面问题时，附截图会很有帮助。
+
+  - type: input
+    id: typst-version
+    attributes:
+      label: Typst version
+      description: 运行 `typst --version` 得到的完整输出
+      placeholder: typst 0.15.0
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: Windows 11 / macOS 15 / Ubuntu 24.04
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Problem
+      description: 描述预期结果、实际结果和复现步骤
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: 尽量提供最小 `.typ` 代码或仓库链接
+      render: typst
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Diagnostics
+      description: 粘贴完整错误或警告
+      render: shell
